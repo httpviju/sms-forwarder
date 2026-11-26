@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox="0 0 960 240" role="img" aria-label="SMS Forwarder by Vijuu">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#093B31" />
+      <stop offset="55%" stop-color="#0F5C4D" />
+      <stop offset="100%" stop-color="#157A66" />
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect width="960" height="240" rx="20" fill="url(#bg)" />
+  <rect width="960" height="240" rx="20" fill="url(#grid)" />
+
+  <!-- Subtle diagonal watermark -->
+  <g transform="translate(760, 125) rotate(-18)" opacity="0.09">
+    <text x="0" y="0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="56" font-weight="800" fill="#FFFFFF" letter-spacing="4">VIJUU</text>
+  </g>
+
+  <!-- App Icon Badge -->
+  <rect x="52" y="52" width="136" height="136" rx="32" fill="#FFFFFF" fill-opacity="0.14" stroke="#FFFFFF" stroke-opacity="0.24" stroke-width="1.5" />
+  <path fill="#FFFFFF" d="M84,88h72c5,0 9,4 9,9v36c0,5 -4,9 -9,9H105l-21,15V97c0,-5 4,-9 9,-9z" />
+  <path fill="#0F5C4D" d="M123,101.5l18,13.5 -18,13.5v-8.25c-12,0 -20.25,3.75 -26.25,11.25 2.25,-11.25 9,-20.25 26.25,-22.5v-7.5z" />
+
+  <!-- Title & Tagline -->
+  <text x="218" y="102" font-family="Segoe UI, Arial, sans-serif" font-size="42" font-weight="800" fill="#FFFFFF">SMS Forwarder</text>
+  <text x="218" y="138" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="500" fill="#D4F5EC">
+    100% Offline • Zero Ads • Background Auto-Forwarding
+  </text>
+
+  <!-- Feature Pills -->
+  <rect x="218" y="158" width="128" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.16" />
+  <text x="282" y="178" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF">No Internet Needed</text>
+
+  <rect x="356" y="158" width="126" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.16" />
+  <text x="419" y="178" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF">Android 8.0+ • 1.1 MB</text>
+
+  <!-- Corner Watermark Signature -->
+  <rect x="734" y="182" width="194" height="32" rx="16" fill="#06261F" fill-opacity="0.65" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1" />
+  <text x="831" y="203" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#A7F3D0">By Vijuu (@httpviju)</text>
+</svg>
